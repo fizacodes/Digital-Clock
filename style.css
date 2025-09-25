@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:url(https://media.istockphoto.com/id/516180836/photo/green-rice-fild-with-evening-sky.jpg?s=612x612&w=0&k=20&c=ctpEGZYCM8-ST1YuJR99vcOInfOnIo4ghZolX18EK8Y=)
+    no-repeat;
+    background-size:cover;
+}
+.clock{
+    width:100%;
+    max-width:380px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.1) ,0px 10px 10px rgba(0,0,0,0.7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:22vh;
+    border-radius:12px;
+    padding:20px;
+}
+.clock h1{
+    font-size:3.5rem;
+    font-weight:bold;
+}
+.clock span{
+    position:relative;
+    top:-13px;
+    margin-left:10px;
+    font-size:1.5rem;
+    font-weight:bold;
+}
+@media screen and (min-width:275px) and (max-width:400px){
+    .clock{
+        max-width:260px;
+        padding:5px;
+    }
+    .clock h1{
+        font-size:1.9rem;
+    }
+}
+@media screen  and (max-width:274px){
+    .clock{
+        max-width:150px;
+        padding:2px;
+    }
+    .clock h1{
+        font-size:1.4rem;
+    }
+    .clock span{
+        font-size:0.6rem;
+    }
+}
